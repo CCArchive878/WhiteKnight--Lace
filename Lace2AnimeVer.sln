@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace2AnimeVer", "Lace2AnimeVer.csproj", "{A067FC4E-8F92-D49D-7028-3F8647A27A6F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A067FC4E-8F92-D49D-7028-3F8647A27A6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A067FC4E-8F92-D49D-7028-3F8647A27A6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A067FC4E-8F92-D49D-7028-3F8647A27A6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A067FC4E-8F92-D49D-7028-3F8647A27A6F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6760181-B064-4CC6-944C-6050767636D7}
+	EndGlobalSection
+EndGlobal
